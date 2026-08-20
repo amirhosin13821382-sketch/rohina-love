@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>امیر ❤️ روهینا</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Tahoma, Arial, sans-serif;
+      min-height: 100vh;
+      color: white;
+      overflow-x: hidden;
+
+      background:
+        radial-gradient(circle at top, #a855f7 0%, transparent 35%),
+        linear-gradient(135deg, #15001e, #42105c, #16001f);
+    }
+
+    /* قلب‌های شناور */
+    .hearts {
+      position: fixed;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .heart {
+      position: absolute;
+      bottom: -60px;
+      font-size: 25px;
+      opacity: 0.7;
+      animation: float 8s linear infinite;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+      }
+
+      15% {
+        opacity: 0.8;
+      }
+
+      100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      width: min(900px, 100%);
+      margin: auto;
+      padding: 20px;
+    }
+
+    /* صفحه اول */
+    .hero {
+      min-height: 95vh;
+
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+
+      text-align: center;
+    }
+
+    .main-heart {
+      font-size: 70px;
+      animation: beat 1.2s infinite;
+
+      filter:
+        drop-shadow(0 0 10px #e879f9)
+        drop-shadow(0 0 25px #a855f7);
+    }
+
+    @keyframes beat {
+      0%, 100% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(1.18);
+      }
+    }
+
+    h1 {
+      margin-top: 20px;
+      font-size: clamp(40px, 9vw, 80px);
+
+      background: linear-gradient(
+        90deg,
+        #ffffff,
+        #e9b5ff,
+        #ffffff
+      );
+
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .subtitle {
+      margin-top: 15px;
+      font-size: 20px;
+      line-height: 2;
+
+      color: #f5dcff;
+    }
+
+    .button {
+      margin-top: 30px;
+
+      border: none;
+      border-radius: 50px;
+
+      padding: 15px 32px;
+
+      font-size: 17px;
+      font-family: inherit;
+
+      color: white;
+
+      cursor: pointer;
+
+      background:
+        linear-gradient(
+          135deg,
+          #c026d3,
+          #7e22ce
+        );
+
+      box-shadow:
+        0 10px 35px rgba(168, 85, 247, 0.4);
+
+      transition: 0.3s;
+    }
+
+    .button:hover {
+      transform: translateY(-4px) scale(1.03);
+
+      box-shadow:
+        0 15px 40px rgba(168, 85, 247, 0.6);
+    }
+
+    /* کارت‌ها */
+
+    section {
+      margin: 30px 0;
+
+      padding: 30px;
+
+      border-radius: 28px;
+
+      background: rgba(255, 255, 255, 0.08);
+
+      border: 1px solid rgba(255, 255, 255, 0.15);
+
+      backdrop-filter: blur(15px);
+
+      box-shadow:
+        0 15px 50px rgba(0, 0, 0, 0.25);
+    }
+
+    h2 {
+      text-align: center;
+
+      margin-bottom: 20px;
+
+      color: #edc4ff;
+
+      font-size: 27px;
+    }
+
+    .letter {
+      text-align: center;
+
+      font-size: 18px;
+
+      line-height: 2.4;
+
+      color: #f9eaff;
+    }
+
+    .reasons {
+      display: grid;
+
+      grid-template-columns:
+        repeat(
+          auto-fit,
+          minmax(170px, 1fr)
+        );
+
+      gap: 15px;
+    }
+
+    .reason {
+      padding: 22px;
+
+      text-align: center;
+
+      border-radius: 22px;
+
+      background:
+        rgba(168, 85, 247, 0.15);
+
+      border:
+        1px solid rgba(255, 255, 255, 0.1);
+
+      transition: 0.3s;
+    }
+
+    .reason:hover {
+      transform: translateY(-6px);
+
+      background:
+        rgba(168, 85, 247, 0.28);
+    }
+
+    .reason span {
+      display: block;
+
+      font-size: 40px;
+
+      margin-bottom: 10px;
+    }
+
+    .final {
+      text-align: center;
+    }
+
+    .final-heart {
+      font-size: 70px;
+
+      animation: beat 1.2s infinite;
+    }
+
+    footer {
+      text-align: center;
+
+      padding: 30px 10px;
+
+      color: #ddb5ed;
+
+      line-height: 2;
+    }
+
+    @media (max-width: 500px) {
+
+      section {
+        padding: 22px 18px;
+      }
+
+      .subtitle {
+        font-size: 17px;
+      }
+
+      .letter {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- قلب‌های متحرک -->
+  <div class="hearts">
+
+    <div class="heart"
+         style="left: 5%; animation-delay: 0s;">
+      💜
+    </div>
+
+    <div class="heart"
+         style="left: 18%; animation-delay: 2s;">
+      ❤️
+    </div>
+
+    <div class="heart"
+         style="left: 32%; animation-delay: 4s;">
+      💕
+    </div>
+
+    <div class="heart"
+         style="left: 50%; animation-delay: 1s;">
+      💜
+    </div>
+
+    <div class="heart"
+         style="left: 68%; animation-delay: 3s;">
+      ❤️
+    </div>
+
+    <div class="heart"
+         style="left: 82%; animation-delay: 5s;">
+      💗
+    </div>
+
+    <div class="heart"
+         style="left: 94%; animation-delay: 1.5s;">
+      💜
+    </div>
+
+  </div>
+
+
+  <main class="container">
+
+    <!-- معرفی -->
+
+    <div class="hero">
+
+      <div class="main-heart">
+        💜
+      </div>
+
+      <h1>
+        روهینا
+      </h1>
+
+      <p class="subtitle">
+        یه گوشه از اینترنت رو فقط برای تو ساختم...
+        <br>
+        چون بعضی آدما ارزش یه سایت اختصاصی رو دارن. 🥹💜
+      </p>
+
+      <!-- رفتن به صفحه مخفی -->
+
+      <button
+        class="button"
+        onclick="goToSecret()">
+
+        پیام مخفی برای روهینا 🔐
+
+      </button>
+
+    </div>
+
+
+    <!-- نامه -->
+
+    <section>
+
+      <h2>
+        💌 یه نامه برای روهینا
+      </h2>
+
+      <p class="letter">
+
+        روهینا جان... 💜
+
+        <br><br>
+
+        شاید همیشه نتونم با کلمات درست
+        بگم چقدر برام مهمی،
+        ولی می‌خوام بدونی که بودنت
+        توی زندگی من یه چیز معمولی نیست.
+
+        <br><br>
+
+        تو می‌تونی با یه لبخند،
+        یه روز معمولی رو تبدیل به
+        یه روز قشنگ کنی. 🥹
+
+        <br><br>
+
+        این سایت شاید فقط چندتا کد باشه،
+        ولی احساسی که پشتشه واقعیه.
+
+        <br><br>
+
+        <strong>
+          روهینا، دوستت دارم. ❤️
+        </strong>
+
+      </p>
+
+    </section>
+
+
+    <!-- دلایل -->
+
+    <section>
+
+      <h2>
+        🥹 چرا دوستت دارم؟
+      </h2>
+
+      <div class="reasons">
+
+        <div class="reason">
+          <span>😊</span>
+          لبخندت
+        </div>
+
+        <div class="reason">
+          <span>💜</span>
+          خودِ خودت بودنت
+        </div>
+
+        <div class="reason">
+          <span>😂</span>
+          خنده‌هامون
+        </div>
+
+        <div class="reason">
+          <span>🫶</span>
+          حس خوبی که کنار تو دارم
+        </div>
+
+        <div class="reason">
+          <span>🥹</span>
+          خاطره‌هایی که ساختیم
+        </div>
+
+        <div class="reason">
+          <span>❤️</span>
+          اینکه تو، خودِ تویی
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- پایان -->
+
+    <section class="final">
+
+      <h2>
+        💜 فقط یه چیز...
+      </h2>
+
+      <div class="final-heart">
+        ❤️
+      </div>
+
+      <p class="letter">
+
+        مهم نیست این سایت چقدر قشنگ باشه...
+
+        <br><br>
+
+        مهم اینه که یه نفر اینجا نشسته
+        و با تمام وجودش دوستت داره.
+
+        <br><br>
+
+        <strong>
+          امیر → روهینا 💜
+        </strong>
+
+      </p>
+
+    </section>
+
+
+    <footer>
+
+      ساخته شده با کلی عشق توسط امیر 💜
+
+      <br>
+
+      برای خاص‌ترین آدم زندگی‌اش،
+      روهینا 🌹
+
+    </footer>
+
+  </main>
+
+
+  <script>
+
+    function goToSecret() {
+
+      window.location.href = "secret.html";
+
+    }
+
+  </script>
+
+</body>
+</html>
